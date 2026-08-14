@@ -87,6 +87,10 @@ img { display:block; max-width:100%; }
 .panel-blue { grid-column:span 7; background:var(--blue); color:var(--white); }
 .panel-green { grid-column:span 7; background:var(--green); color:var(--white); }
 .build-log { position:relative; padding:120px 0 140px; overflow:hidden; isolation:isolate; background:var(--ink); color:var(--white); }
+
+/* Keep the supplied banner edge-to-edge while preserving its complete artwork on every viewport. */
+.frog-banner-band { position:relative; z-index:1; width:100vw; margin-left:calc(50% - 50vw); overflow:hidden; isolation:isolate; background:#e60012; }
+.frog-banner-band img { display:block; width:100%; height:auto; max-width:none; }
 .section-head-dark { display:block; }
 .section-head-dark h2 { max-width:980px; margin-left:auto; }
 .section-head-dark h2 span { color:var(--yellow); }
