@@ -1,0 +1,34 @@
+2026-08-14 — Build a $FROG website from the existing folder template and supplied origin story, with floating green/red/yellow/blue blocks in the hero and Telegram, X, Live Chart, and Buy buttons for Robinhood Chain. Do not add unrequested features.
+2026-08-14 — Reject the generic first pass; rebuild from the example folder's layouts and style, and remove the floating-block backgrounds so only the blocks remain.
+2026-08-14 — Remove the three specified small text references; make the hero frog react on hover; turn the four hero actions into rendered LEGO-style blocks; float the footer blocks; add playful scroll, hover, tilt, and cursor interactions throughout the site.
+2026-08-14 — Remove the visible colored cards behind the four hero actions; show only the freestanding rendered bricks with Buy, Telegram, X, and Chart icons mounted on them.
+2026-08-14 — Make the four action icons look recessed and molded into the brick faces with same-surface darkening, an upper highlight, and a lower stamped shadow.
+2026-08-14 — Stabilize the custom brick cursor and interactive card tilt so resting on a block or card cannot make the pointer or target jump sideways.
+2026-08-14 — Replace the green text header wordmark with the supplied F3 LEGO-style $FROG logo after removing its red background and cropping it for the header.
+2026-08-14 — Separate the four generated block colors as individual decorative floaters across Origin and Build Log only, with independent bobbing and up/down scroll parallax; keep them out of the hero and footer.
+2026-08-14 — Rework the mobile website so the hero and supporting sections no longer overlap, clip, or feel chaotic; preserve the established desktop composition.
+2026-08-14 — Apply the supplied rounded halftone card/button system, add a contract-address copy strip, a How to Buy section, a dotted grain overlay, and the supplied cast banner above the footer; remove the top LEGO rail and black borders from moving rails.
+2026-08-14 — Preserve the four freestanding LEGO hero action blocks and their stamped icons while continuing the other halftone, CA, acquisition, banner, and rail edits.
+2026-08-14 — Standardize all cards and standard buttons on the footer controls' rounded halftone treatment and straight lift/press response; keep the LEGO action blocks as the visual exception but match their interaction timing and movement.
+2026-08-14 — Move every stamped action icon from the center seam onto the left-facing panel of its LEGO block so it reads as physically attached to that side.
+2026-08-14 — Replace the large Origin mirror image with the supplied `OG LOGO/F7.png` artwork and keep the rest of the page unchanged.
+2026-08-14 — Remove all visible image-reference card captions across the website so each reference card displays only its image.
+2026-08-14 — Change only the Origin section's “Built, not drawn.” card from red to green.
+2026-08-14 — Remove the two decorative floating block groups from the bottom footer while preserving the footer content and layout.
+2026-08-14 — Replace the four hero link block visuals with the newly supplied Buy, Telegram, X, and Chart block artwork while preserving their existing destinations and accessible names.
+2026-08-14 — Audit all ordinary cards and buttons and standardize them on the footer controls' black outline, 20px radius, halftone surface, black depth shadow, and lift/press behavior; preserve the LEGO-shaped links, dashed CA field, and circular route markers as intentional forms.
+2026-08-14 — Remove the two large desktop grid gaps by expanding the final Origin card and 2020 timeline card across their full rows, and center the Origin and Build Log headings like the hero headline.
+2026-08-14 — Remove “Specimen Log,” split the specimen heading into white “Everyone Who” and green “Showed Up,” and move the complete cast banner above the $FROG on Hood community section.
+2026-08-14 — Remove the small “Origin / 1984,” “Route to Acquisition,” “$FROG on Hood,” and “Specimen Log” labels completely, and close the heading space they occupied.
+2026-08-14 — Replace every user-facing occurrence of “brick” or “bricks” with “block” or “blocks,” including headings, body copy, metadata, alternative text, and footer copy, while preserving technical class names and asset paths.
+2026-08-14 — Replace the small Origin beach image with the supplied `PLAIN LOGO/F2.png` plain frog artwork on a red background while preserving the existing image-card layout and behavior.
+2026-08-14 — Replace the three circular How to Buy route markers with the supplied custom numbered LEGO block artwork, centered and scaled for desktop and mobile while preserving the dashed route and accessible step labels.
+2026-08-14 — Add more independently floating LEGO blocks in varied sizes across the non-hero, non-footer content sections, with selected blocks overlapping card edges while preserving text clarity and mobile stability.
+2026-08-14 — Preserve the full supplied cast banner on mobile by removing the phone-only cover crop and allowing its native wide aspect ratio to render within the viewport.
+2026-08-14 — Reduce the four hero action blocks and their responsive image scale so the frog remains the visual focal point without changing the links or stamped faces.
+2026-08-14 — Add capped mobile scroll drift for the hero frog/title, restrained phone parallax for section floaters, staggered action-block bobbing, and a tactile reveal settle without changing mobile document flow.
+2026-08-14 — Keep the four mobile hero link blocks in one compact horizontal row so they no longer wrap into two oversized lines; preserve their destinations, animation, and tap labels.
+2026-08-14 — Add a subtle phone-only frog float while keeping its existing capped scroll transform on the wrapper, so the character moves like the decorative blocks without changing document flow.
+2026-08-14 — Set the supplied transparent $FROG wordmark as the browser favicon.
+2026-08-14 — Set the supplied `OG LOGO/F7.png` artwork as the Open Graph and Twitter link preview image.
+2026-08-14 — Capture the reusable design doctrine from this build: reference-led originality, protected focal hierarchy, deliberate responsive states, capped progressive motion, canonical assets, consistent interactions, purposeful copy, honest claims, and evidence-based QA.

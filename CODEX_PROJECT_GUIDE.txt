@@ -1,0 +1,10 @@
+$FROG WEBSITE DELIVERY GUIDE
+
+Goal: Present the attached OG LEGO Frog origin story and direct visitors to Buy, Telegram, X, and Live Chart actions for $FROG on Robinhood Chain.
+Owner: index.html owns structure/copy/links; styles.css owns layout/visual behavior; supplied asset folders own imagery.
+Scope: One responsive landing page using the existing template. No extra pages, wallet connection, tokenomics, roadmap, or backend.
+Risks: Project-specific social, chart, and buy URLs were not supplied; platform-level links are used temporarily. Historical story copy is supplied by the user and is not independently fact-checked here.
+Checks: Desktop and mobile browser rendering, navigation/anchors, external action destinations, broken-image scan, console, horizontal overflow, JavaScript syntax, design QA, and GitGecko deterministic review.
+Files: index.html, styles.css, script.js, supplied image folders, generated transparent cutouts, .docs/, .refs/, design-qa.md.
+Open item: Replace the four platform-level destinations with official $FROG project URLs when available.
+Strongest next prompt: “Replace the placeholder Buy, Telegram, X, and Live Chart destinations with these official URLs: …”
